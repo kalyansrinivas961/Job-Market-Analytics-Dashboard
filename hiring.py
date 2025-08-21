@@ -129,7 +129,7 @@ st.markdown('<h1 class="main-header">💼 Job Market Analytics Dashboard</h1>', 
 def load_data():
     try:
         # Try to load the actual dataset
-        df = pd.read_csv("job_descriptions.csv")
+        df = pd.read_csv("job_descriptions.csv") # download the csv file from https://www.kaggle.com/datasets/ravindrasinghrana/job-description-dataset?resource=download
         st.success("Successfully loaded job_descriptions.csv")
         
         # Map the actual column names to expected column names
@@ -524,4 +524,5 @@ st.markdown(
     </div>
     """,
     unsafe_allow_html=True
+
 )
